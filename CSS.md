@@ -1,5 +1,5 @@
 ## Colors ##
-* WDWNT Blue: #1B7CF5
+* WDWNT Blue: #1b7cf5
 * Dark blue #0A3162
 * Dark WDWNT Blue: #082549
 
